@@ -20,8 +20,8 @@
 /*SELECTOR DE TIPO - ETIQUETAS*/
 h2 {
     text-align: center;
-    font-size: 15px;
-    text-decoration: underline;
+    font-size: 35px;
+    text-decoration: underline
 }
 
 /*SELECTOR DE CLASE*/
@@ -70,4 +70,20 @@ h2 {
 p{
     color: var(--texto);
     text-align: justify
+}
+
+aside{
+    color: red;
+    font-style: ital;
+    padding: 30px;
+}
+
+footer{
+    color: black;
+}
+
+img{
+    border-radius: 30px;
+    box-shadow:0 10px 30px #C9B5E0;
+
 }
