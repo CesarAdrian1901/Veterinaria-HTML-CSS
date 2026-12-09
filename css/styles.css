@@ -1,0 +1,73 @@
+/*CREAR VARIABLES PARA LOS COLORES*/
+:root {
+    --primario: #00105B;
+    --secundario: #6061B6;
+    --fondo: #C9B5E0;
+    --texto: #FCF9EC;
+    --blanco: #ffffff;
+}
+
+/*TIPOS DE SELECTORES*/
+/*UNIVERSAL*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Geologica", sans-serif;
+    background-color: var(--secundario);
+}
+
+/*SELECTOR DE TIPO - ETIQUETAS*/
+h2 {
+    text-align: center;
+    font-size: 15px;
+    text-decoration: underline;
+}
+
+/*SELECTOR DE CLASE*/
+.nav-bar {
+    background: linear-gradient(135deg, var(--primario), var(--fondo));
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--texto);
+    margin-bottom: 30px;
+}
+
+.nav-enlace{
+    color: var(--texto);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 400;
+    padding: 8px 16px;
+    background-color: transparent;
+    font-size: 20px;
+}
+
+/*COLOR QUE SALEN CUANDO PASAS EL MOUSE POR ENCIMA*/
+.nav-enlace:hover{
+    background-color: var(--fondo);
+}
+/*selector de ID*/
+
+#contenedor-principal{
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#parrafo{
+    color: var(--texto);
+    text-align: justify;
+    padding: 30px;
+    border-radius: 100px;
+    box-shadow: 0 10px 30px var(--texto);
+    border-top: 6px solid var(--primario);
+}
+
+p{
+    color: var(--texto);
+    text-align: justify
+}
